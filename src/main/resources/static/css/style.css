@@ -1,0 +1,20 @@
+.sidebar {
+	width: 250px;
+	height: 100vh;
+	position: fixed;
+	background-color: rgb(29, 28, 28);
+}
+
+.sidebar .nav-link {
+	color: white;
+}
+
+.sidebar .nav-link:hover {
+	background-color: rgb(84, 80, 80);
+}
+
+.content {
+	width: 100%;
+	margin-left: 250px;
+	padding: 20px;
+}
